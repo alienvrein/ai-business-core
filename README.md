@@ -1,5 +1,10 @@
 # AI Business Core™ (AIBC)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24349774.svg)](https://doi.org/10.5281/zenodo.24349774)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/alienvrein/ai-business-core/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/alienvrein/ai-business-core)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-ai--obligations--registry-yellow)](https://huggingface.co/datasets/vreinn/ai-obligations-registry)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 [English](#english) · [Español](#español)
 
 ---
